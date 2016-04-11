@@ -7,3 +7,7 @@ As of 11 Apr. 2016 the project is undergoing rapid development and testing befor
 
 ##Project roadmap#
 Once the project launches for Chrome development will focus on porting the extension to other browsers.  
+
+##Resources#
+* Project home page: [http://webhistorian.org/](http://webhistorian.org/)
+* PI/lead author's home page: [http://ericka.cc/](http://ericka.cc/)
