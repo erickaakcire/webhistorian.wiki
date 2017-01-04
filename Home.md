@@ -2,12 +2,32 @@
 
 The goal of the project is to give users useful insights into their own browsing behavior, and to provide researchers with a platform for incorporating web browsing trace data into their research methods. 
 
+This wiki will be used to document the technical features of the extension. For use-cases and examples see our [blog](http://webhistorian.org/blog/). Links will be activated as content is developed. 
+
+##Features#
+
+* Home screen
+* Navigation
+* Visits View & Habits View
+* Time heatmap
+* Network
+* Data Table
+* Upload
+* Server features (research participants only)
+
+##User FAQs#
+**How do I disable the "nag" screen reminding me to consider participating in the research project?**
+Go to the bottom of the home page and click on "Settings" then click to disable reminders to participate in the research project.
+
 ##Current status#
-The project is undergoing rapid development and beta testing for a launch on the Chrome Web store. The main branch is usable when downloaded and run using Chrome's extension developer mode (see the README.md displayed below the repository [here](https://github.com/erickaakcire/webhistorian) for instructions). 
+The project has launched on the Chrome Web store, and has been submitted for review to Firefox. 
 
 ##Project roadmap#
-Once the project launches for Chrome, development will focus on porting the extension to other browsers and platforms.
+* Complete Firefox approval process
+* Develop documentation
+* Develop a Safari solution
+* Submit for Edge once they enable the history API (spring 2017)
 
 ##Resources#
 * Project home page: [http://webhistorian.org/](http://webhistorian.org/)
-* PI/lead author's home page: [http://ericka.cc/](http://ericka.cc/)
+* Short [paper about Web Historian](http://hdl.handle.net/2142/89388)
